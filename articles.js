@@ -1,99 +1,107 @@
-// Weekly editorial selection. Dates and summaries are plain text.
-// publishedAt: verified original date; sharedAt: date shared on CERCO.DEV.
-// Images are optional; every referenced asset must exist in assets/articles/.
+// Weekly readings. publishedAt is the original publication date; sharedAt is internal sharing history.
 window.SITE_ARTICLES = [
   {
-    "url": "https://api-docs.deepseek.com/updates/#date-2026-11-13",
-    "title": "Releasing the full suite of application APIs",
-    "source": "DeepSeek",
-    "publishedAt": "2026-11-13",
-    "sharedAt": "2026-11-17",
+    "url": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
+    "title": "Check what your AI agents do before they do it, with Semantic governance policies",
+    "source": "Google Developers",
+    "publishedAt": "2026-11-20",
     "summaries": {
-      "es": "DeepSeek abre búsqueda web, lectura de enlaces, archivos y voz mediante sus APIs, con un cliente de ejemplo abierto. La guía enseña a conservar los bloques de herramientas entre turnos y renderizar citas. Es una ruta concreta para integrar estas funciones; el cliente de demostración no equivale a una aplicación lista para producción.",
-      "en": "DeepSeek opens web search, URL reading, files and voice through its APIs, with an open-source example client. The guide explains preserving tool blocks across turns and rendering citations. A concrete integration path; the demonstration client is not a production-ready application."
+      "es": "Google muestra cómo revisar llamadas a herramientas fuera del agente, contrastando reglas e intención del usuario antes de permitir una acción. Enseña a probar políticas y auditar decisiones. Está en vista previa: el juez es probabilístico, requiere Agent Gateway y no evalúa respuestas en streaming.",
+      "en": "Google shows how to inspect tool calls outside the agent, checking rules and user intent before allowing an action. Learn to test policies and audit decisions. The preview uses a probabilistic judge, requires Agent Gateway and does not evaluate streamed responses."
     },
+    "sharedAt": "2026-11-23",
     "image": {
-      "src": "assets/articles/2026-11-17/connected-tools-640.webp",
-      "srcset": "assets/articles/2026-11-17/connected-tools-160.webp 160w, assets/articles/2026-11-17/connected-tools-320.webp 320w, assets/articles/2026-11-17/connected-tools-640.webp 640w",
+      "src": "assets/articles/2026-11-23/action-gate-640.webp",
+      "srcset": "assets/articles/2026-11-23/action-gate-160.webp 160w, assets/articles/2026-11-23/action-gate-320.webp 320w, assets/articles/2026-11-23/action-gate-640.webp 640w",
       "width": 640,
       "height": 960,
       "alt": {
-        "es": "Un concentrador electrónico conecta un globo, un documento y un altavoz.",
-        "en": "An electronic hub connecting a globe, a document and a speaker."
+        "es": "Una compuerta con lente de inspección separa una pinza robótica de una palanca.",
+        "en": "An inspection gate with a lens separates a robotic gripper from a lever."
       }
     }
   },
   {
-    "url": "https://developer.nvidia.com/blog/adapt-human-motion-for-robots-with-nvidia-soma-retargeter/",
-    "title": "Adapt Human Motion for Robots with NVIDIA SOMA Retargeter",
+    "url": "https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition/",
+    "title": "Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition",
     "source": "NVIDIA",
-    "publishedAt": "2026-11-13",
-    "sharedAt": "2026-11-17",
+    "publishedAt": "2026-11-19",
     "summaries": {
-      "es": "Una guía con código abierto para adaptar movimientos humanos a las proporciones y articulaciones de un robot. Recorre configuración, cinemática inversa y corrección de apoyos, hasta preparar datos para entrenar controladores. La lección transferible es separar la trayectoria deseada del control físico y evaluar equilibrio, contactos y límites de actuadores en simulación.",
-      "en": "An open-source guide to adapting human motion to a robot’s proportions and joints. It covers configuration, inverse kinematics and foot-contact correction, then prepares data for controller training. The transferable lesson is to separate desired trajectories from physical control and evaluate balance, contacts and actuator limits in simulation."
+      "es": "Una cámara científica conecta su electrónica de lectura con la GPU mediante DAQIRI. Incluye configuración y pruebas para ordenar paquetes y separar adquisición masiva de señales de control. La lección es medir toda la ruta del sensor: los 2–4 microsegundos publicados corresponden a comunicación en loopback, no al ciclo completo de IA.",
+      "en": "A scientific camera connects its readout electronics to a GPU through DAQIRI. Configuration and benchmarks show packet ordering and separate paths for bulk acquisition and control. Measure the entire sensor pipeline: the reported 2–4 microseconds cover loopback communication, not a complete AI control cycle."
     },
+    "sharedAt": "2026-11-23",
     "image": {
-      "src": "assets/articles/2026-11-17/robot-motion-640.webp",
-      "srcset": "assets/articles/2026-11-17/robot-motion-160.webp 160w, assets/articles/2026-11-17/robot-motion-320.webp 320w, assets/articles/2026-11-17/robot-motion-640.webp 640w",
+      "src": "assets/articles/2026-11-23/sensor-gpu-640.webp",
+      "srcset": "assets/articles/2026-11-23/sensor-gpu-160.webp 160w, assets/articles/2026-11-23/sensor-gpu-320.webp 320w, assets/articles/2026-11-23/sensor-gpu-640.webp 640w",
       "width": 640,
       "height": 960,
       "alt": {
-        "es": "Un robot articulado imita la postura de una pequeña figura humana detrás de él.",
-        "en": "A jointed robot matching the pose of a smaller human figure behind it."
+        "es": "Un detector de cámara conectado por cables gruesos a un módulo de procesamiento.",
+        "en": "A camera detector connected by thick cables to a processing module."
       }
     }
   },
   {
-    "url": "https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/",
-    "title": "How Agent Anomaly Detection scores on benchmarks we didn't write",
-    "source": "Google Developers",
-    "publishedAt": "2026-11-12",
-    "sharedAt": "2026-11-17",
-    "summaries": {
-      "es": "Google evalúa su detector con pruebas públicas y explica sus puntos ciegos, especialmente la memoria contaminada y las falsas alarmas. La lección es separar detección posterior de bloqueo previo y medir ambas. El estudio usa un modelo y aplicaciones simuladas; el servicio sigue en vista previa privada y no detiene acciones.",
-      "en": "Google evaluates its detector on public tests and explains blind spots, especially poisoned memory and false alarms. The lesson is to measure post-execution detection separately from preventive blocking. The study uses one model and simulated apps; the service remains in private preview and does not stop actions."
-    }
-  },
-  {
-    "url": "https://aws.amazon.com/blogs/machine-learning/from-prototype-to-production-engineering-agents-with-agent-dlc/",
-    "title": "From prototype to production: Engineering agents with Agent DLC",
+    "url": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/",
+    "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
     "source": "AWS",
-    "publishedAt": "2026-11-12",
-    "sharedAt": "2026-11-17",
+    "publishedAt": "2026-11-18",
     "summaries": {
-      "es": "Una guía con repositorio para definir criterios de aceptación, repetir evaluaciones y convertir fallas en mejoras verificables. Su asistente de ejemplo muestra cómo una buena puntuación puede ocultar información faltante. Puedes adaptar el ciclo a tu stack: cambiar una cosa, revisar la evidencia y volver a evaluar; la implementación usa Bedrock AgentCore.",
-      "en": "A repository-backed guide to acceptance criteria, repeated evaluations and verifiable improvements. Its example assistant shows how a strong score can hide missing information. Adapt the cycle to your stack: change one thing, inspect the evidence and evaluate again; the implementation uses Bedrock AgentCore."
+      "es": "Un tutorial para desplegar un modelo con vLLM, contenedores y funciones con GPU. Puedes trasladar a tu stack las ideas de compartir el modelo entre solicitudes, calentar versiones antes de activarlas y controlar la procedencia de los pesos. La implementación usa Lambda Managed Instances; la capacidad EC2 y su administración tienen costo.",
+      "en": "A walkthrough for deploying a model with vLLM, containers and GPU-backed functions. Reuse the ideas of sharing one model across requests, warming versions before activation and controlling model-weight sources in your own stack. The implementation uses Lambda Managed Instances; EC2 capacity and its management incur charges."
     },
+    "sharedAt": "2026-11-23",
     "image": {
-      "src": "assets/articles/2026-11-17/release-workbench-640.webp",
-      "srcset": "assets/articles/2026-11-17/release-workbench-160.webp 160w, assets/articles/2026-11-17/release-workbench-320.webp 320w, assets/articles/2026-11-17/release-workbench-640.webp 640w",
+      "src": "assets/articles/2026-11-23/gpu-serving-640.webp",
+      "srcset": "assets/articles/2026-11-23/gpu-serving-160.webp 160w, assets/articles/2026-11-23/gpu-serving-320.webp 320w, assets/articles/2026-11-23/gpu-serving-640.webp 640w",
       "width": 640,
       "height": 960,
       "alt": {
-        "es": "Un módulo pasa por un banco de pruebas con una cinta que regresa al inicio.",
-        "en": "A module passing through a test bench with a conveyor returning to the start."
+        "es": "Un servidor con una tarjeta GPU recibe varios bloques por un conducto superior.",
+        "en": "A server with one GPU card receives several blocks through an upper chute."
       }
     }
   },
   {
-    "url": "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/",
-    "title": "Catch Go bugs that fuzzing misses with Gemini and a constraint solver",
+    "url": "https://developers.googleblog.com/gemini-hydrogen-for-robotics/",
+    "title": "Gemini 4 Hydrogen: a faster model for general purpose robotics",
     "source": "Google Developers",
-    "publishedAt": "2026-11-12",
-    "sharedAt": "2026-11-17",
+    "publishedAt": "2026-11-17",
     "summaries": {
-      "es": "Combina Gemini, ensamblador y Z3 para buscar entradas que provocan errores en Go, y luego las ejecuta con go test. Enseña una forma útil de unir IA con verificación independiente. Un resultado sin fallas en el modelo del solver no demuestra que el programa sea correcto; también explica cómo mejorar el fuzzing.",
-      "en": "Combines Gemini, assembly and Z3 to find inputs that trigger Go errors, then executes them with go test. A useful way to pair AI with independent verification. A solver model without a failing case does not prove program correctness; the article also explains how to improve fuzzing."
+      "es": "El plugin de robótica para Antigravity reúne preparación del hardware, calibración de cámaras, simulación y aplicaciones con Gemini. Sus demostraciones de brazos que clasifican objetos ayudan a conectar software con dispositivos físicos. La idea reutilizable es validar percepción y movimientos por etapas; las demos no acreditan seguridad para una operación real.",
+      "en": "The Antigravity robotics plugin brings together hardware setup, camera calibration, simulation and Gemini applications. Object-sorting arm demonstrations connect software with physical devices. The reusable idea is to validate perception and motion in stages; these demos do not establish safety for real-world operation."
     },
+    "sharedAt": "2026-11-23",
     "image": {
-      "src": "assets/articles/2026-11-17/bug-reproducer-640.webp",
-      "srcset": "assets/articles/2026-11-17/bug-reproducer-160.webp 160w, assets/articles/2026-11-17/bug-reproducer-320.webp 320w, assets/articles/2026-11-17/bug-reproducer-640.webp 640w",
+      "src": "assets/articles/2026-11-23/robot-workcell-640.webp",
+      "srcset": "assets/articles/2026-11-23/robot-workcell-160.webp 160w, assets/articles/2026-11-23/robot-workcell-320.webp 320w, assets/articles/2026-11-23/robot-workcell-640.webp 640w",
       "width": 640,
       "height": 960,
       "alt": {
-        "es": "Dos piezas encajadas sostienen un pequeño insecto mecánico sobre un zócalo de pruebas.",
-        "en": "Two interlocking pieces holding a small mechanical bug above a test socket."
+        "es": "Un brazo robótico con cámara coloca un cubo sobre una cinta transportadora.",
+        "en": "A robot arm with a camera places a cube on a conveyor belt."
+      }
+    }
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.21845",
+    "title": "EmbedGym: Letting Coding Agents Develop and Debug Embedded Firmware Without Physical Hardware",
+    "source": "EmbedGym · arXiv",
+    "publishedAt": "2026-11-16",
+    "summaries": {
+      "es": "EmbedGym permite que un agente ejecute firmware, cambie entradas de sensores e inspeccione periféricos simulados. El preprint muestra por qué compilar y leer logs no basta: hay que provocar estados y comprobar respuestas. Su comparación física abarca 60 binarios; la simulación aporta pruebas reproducibles, pero conviene verificar también la placa real.",
+      "en": "EmbedGym lets an agent execute firmware, change sensor inputs and inspect simulated peripherals. The preprint explains why compilation and logs are insufficient: actively vary conditions and check responses. Its physical comparison covers 60 binaries; simulation provides repeatable tests, while the real board still needs verification."
+    },
+    "sharedAt": "2026-11-23",
+    "image": {
+      "src": "assets/articles/2026-11-23/firmware-lab-640.webp",
+      "srcset": "assets/articles/2026-11-23/firmware-lab-160.webp 160w, assets/articles/2026-11-23/firmware-lab-320.webp 320w, assets/articles/2026-11-23/firmware-lab-640.webp 640w",
+      "width": 640,
+      "height": 960,
+      "alt": {
+        "es": "Una placa de pruebas con microcontrolador, perilla y LED conectados a una sonda.",
+        "en": "A test board with a microcontroller, knob and LED connected to a probe."
       }
     }
   }
