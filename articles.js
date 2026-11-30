@@ -1,107 +1,107 @@
 // Weekly readings. publishedAt is the original publication date; sharedAt is internal sharing history.
 window.SITE_ARTICLES = [
   {
-    "url": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
-    "title": "Check what your AI agents do before they do it, with Semantic governance policies",
-    "source": "Google Developers",
-    "publishedAt": "2026-11-20",
+    "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+    "title": "Migrating our Messages API to Rust",
+    "source": "Anthropic",
+    "publishedAt": "2026-11-25",
+    "sharedAt": "2026-11-30",
     "summaries": {
-      "es": "Google muestra cómo revisar llamadas a herramientas fuera del agente, contrastando reglas e intención del usuario antes de permitir una acción. Enseña a probar políticas y auditar decisiones. Está en vista previa: el juez es probabilístico, requiere Agent Gateway y no evalúa respuestas en streaming.",
-      "en": "Google shows how to inspect tool calls outside the agent, checking rules and user intent before allowing an action. Learn to test policies and audit decisions. The preview uses a probabilistic judge, requires Agent Gateway and does not evaluate streamed responses."
+      "es": "Anthropic explica cómo verificó una migración escrita con Claude: comparación con tráfico real, pruebas aisladas y revisión humana. La lección transferible es diseñar señales de verificación independientes del código generado, sin duplicar cobros ni exponer solicitudes privadas. Pasar los tests iniciales no garantizaba comportarse igual que producción.",
+      "en": "Anthropic explains how it verified a migration written with Claude: comparison against live traffic, isolated tests and human review. The transferable lesson is to design verification signals independent of generated code, without double billing or exposing private requests. Passing the initial tests did not guarantee parity with production."
     },
-    "sharedAt": "2026-11-23",
     "image": {
-      "src": "assets/articles/2026-11-23/action-gate-640.webp",
-      "srcset": "assets/articles/2026-11-23/action-gate-160.webp 160w, assets/articles/2026-11-23/action-gate-320.webp 320w, assets/articles/2026-11-23/action-gate-640.webp 640w",
+      "src": "assets/articles/2026-11-30/migration-parity-640.webp",
+      "srcset": "assets/articles/2026-11-30/migration-parity-160.webp 160w, assets/articles/2026-11-30/migration-parity-320.webp 320w, assets/articles/2026-11-30/migration-parity-640.webp 640w",
       "width": 640,
       "height": 960,
       "alt": {
-        "es": "Una compuerta con lente de inspección separa una pinza robótica de una palanca.",
-        "en": "An inspection gate with a lens separates a robotic gripper from a lever."
+        "es": "Dos columnas de módulos conectadas por un comparador con lente central.",
+        "en": "Two columns of modules connected by a comparator with a central lens."
       }
     }
   },
   {
-    "url": "https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition/",
-    "title": "Enabling Real-Time AI for Scientific Instruments with GPU-Native Data Acquisition",
-    "source": "NVIDIA",
-    "publishedAt": "2026-11-19",
+    "url": "https://huggingface.co/blog/sensenova/roborsi",
+    "title": "SenseNova-RoboRSI: Integrating VLA and Code as Policy Through Model–Harness Co-Evolution",
+    "source": "SenseNova · Hugging Face",
+    "publishedAt": "2026-11-25",
+    "sharedAt": "2026-11-30",
     "summaries": {
-      "es": "Una cámara científica conecta su electrónica de lectura con la GPU mediante DAQIRI. Incluye configuración y pruebas para ordenar paquetes y separar adquisición masiva de señales de control. La lección es medir toda la ruta del sensor: los 2–4 microsegundos publicados corresponden a comunicación en loopback, no al ciclo completo de IA.",
-      "en": "A scientific camera connects its readout electronics to a GPU through DAQIRI. Configuration and benchmarks show packet ordering and separate paths for bulk acquisition and control. Measure the entire sensor pipeline: the reported 2–4 microseconds cover loopback communication, not a complete AI control cycle."
+      "es": "RoboRSI combina propuestas de movimiento de un modelo visión-lenguaje-acción con control programado que puede revisarlas y corregirlas. Explica cómo mejorar juntos el modelo y sus herramientas, con pesos y código abiertos. Sus pruebas físicas abarcan diez intentos por tarea: ilustran recuperación y coordinación, pero todavía muestran errores de precisión.",
+      "en": "RoboRSI combines motion proposals from a vision-language-action model with programmed control that can inspect and correct them. It explains how to improve the model and its tools together, with open weights and code. Physical tests cover ten attempts per task: they illustrate recovery and coordination while still showing precision errors."
     },
-    "sharedAt": "2026-11-23",
     "image": {
-      "src": "assets/articles/2026-11-23/sensor-gpu-640.webp",
-      "srcset": "assets/articles/2026-11-23/sensor-gpu-160.webp 160w, assets/articles/2026-11-23/sensor-gpu-320.webp 320w, assets/articles/2026-11-23/sensor-gpu-640.webp 640w",
+      "src": "assets/articles/2026-11-30/robot-policy-640.webp",
+      "srcset": "assets/articles/2026-11-30/robot-policy-160.webp 160w, assets/articles/2026-11-30/robot-policy-320.webp 320w, assets/articles/2026-11-30/robot-policy-640.webp 640w",
       "width": 640,
       "height": 960,
       "alt": {
-        "es": "Un detector de cámara conectado por cables gruesos a un módulo de procesamiento.",
-        "en": "A camera detector connected by thick cables to a processing module."
+        "es": "Dos pinzas robóticas alinean un cuenco sobre otro bajo una cámara.",
+        "en": "Two robotic grippers align one bowl above another beneath a camera."
       }
     }
   },
   {
-    "url": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/",
-    "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
+    "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
+    "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
+    "source": "NVIDIA · Hugging Face",
+    "publishedAt": "2026-11-24",
+    "sharedAt": "2026-11-30",
+    "summaries": {
+      "es": "Un tutorial completo para añadir evasión de obstáculos a Microduck: sensor ToF, entrenamiento en simulación, exportación ONNX y pruebas en el robot. Separa navegación y equilibrio; el navegador corre en una laptop. Incluye modo sin movimiento, límite de velocidad y parada con datos vencidos, detalles útiles al integrar IA con electrónica.",
+      "en": "A complete tutorial for adding obstacle avoidance to Microduck: ToF sensing, simulation training, ONNX export and robot testing. Navigation is separate from balance, and the navigator runs on a laptop. A motion-free dry run, speed limit and stale-input stop offer useful details for integrating AI with electronics."
+    },
+    "image": {
+      "src": "assets/articles/2026-11-30/microduck-navigation-640.webp",
+      "srcset": "assets/articles/2026-11-30/microduck-navigation-160.webp 160w, assets/articles/2026-11-30/microduck-navigation-320.webp 320w, assets/articles/2026-11-30/microduck-navigation-640.webp 640w",
+      "width": 640,
+      "height": 960,
+      "alt": {
+        "es": "Un pequeño robot bípedo con sensor frontal sortea dos conos.",
+        "en": "A small biped robot with a front sensor steps around two cones."
+      }
+    }
+  },
+  {
+    "url": "https://aws.amazon.com/blogs/security/delegate-user-access-to-ai-agents-with-amazon-cognito-token-exchange/",
+    "title": "Delegate user access to AI agents with Amazon Cognito token exchange",
     "source": "AWS",
-    "publishedAt": "2026-11-18",
+    "publishedAt": "2026-11-24",
+    "sharedAt": "2026-11-30",
     "summaries": {
-      "es": "Un tutorial para desplegar un modelo con vLLM, contenedores y funciones con GPU. Puedes trasladar a tu stack las ideas de compartir el modelo entre solicitudes, calentar versiones antes de activarlas y controlar la procedencia de los pesos. La implementación usa Lambda Managed Instances; la capacidad EC2 y su administración tienen costo.",
-      "en": "A walkthrough for deploying a model with vLLM, containers and GPU-backed functions. Reuse the ideas of sharing one model across requests, warming versions before activation and controlling model-weight sources in your own stack. The implementation uses Lambda Managed Instances; EC2 capacity and its management incur charges."
+      "es": "Una guía para que los agentes actúen por un usuario con tokens limitados al recurso y los permisos necesarios. Distingue delegación de suplantación y conserva quién autorizó y quién ejecutó la acción. Usa Cognito y AgentCore, pero reducir permisos en cada salto y verificar ambas identidades son principios trasladables a tu backend.",
+      "en": "A guide to letting agents act for a user with tokens limited to the required resource and permissions. It distinguishes delegation from impersonation and preserves who authorized and who performed the action. It uses Cognito and AgentCore, but narrowing permissions at each hop and checking both identities transfer to your own backend."
     },
-    "sharedAt": "2026-11-23",
     "image": {
-      "src": "assets/articles/2026-11-23/gpu-serving-640.webp",
-      "srcset": "assets/articles/2026-11-23/gpu-serving-160.webp 160w, assets/articles/2026-11-23/gpu-serving-320.webp 320w, assets/articles/2026-11-23/gpu-serving-640.webp 640w",
+      "src": "assets/articles/2026-11-30/delegated-access-640.webp",
+      "srcset": "assets/articles/2026-11-30/delegated-access-160.webp 160w, assets/articles/2026-11-30/delegated-access-320.webp 320w, assets/articles/2026-11-30/delegated-access-640.webp 640w",
       "width": 640,
       "height": 960,
       "alt": {
-        "es": "Un servidor con una tarjeta GPU recibe varios bloques por un conducto superior.",
-        "en": "A server with one GPU card receives several blocks through an upper chute."
+        "es": "Una mano entrega una llave pequeña a una pinza frente a una cerradura.",
+        "en": "A hand passes a small key to a gripper in front of a lock."
       }
     }
   },
   {
-    "url": "https://developers.googleblog.com/gemini-hydrogen-for-robotics/",
-    "title": "Gemini 4 Hydrogen: a faster model for general purpose robotics",
+    "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
+    "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
     "source": "Google Developers",
-    "publishedAt": "2026-11-17",
+    "publishedAt": "2026-11-24",
+    "sharedAt": "2026-11-30",
     "summaries": {
-      "es": "El plugin de robótica para Antigravity reúne preparación del hardware, calibración de cámaras, simulación y aplicaciones con Gemini. Sus demostraciones de brazos que clasifican objetos ayudan a conectar software con dispositivos físicos. La idea reutilizable es validar percepción y movimientos por etapas; las demos no acreditan seguridad para una operación real.",
-      "en": "The Antigravity robotics plugin brings together hardware setup, camera calibration, simulation and Gemini applications. Object-sorting arm demonstrations connect software with physical devices. The reusable idea is to validate perception and motion in stages; these demos do not establish safety for real-world operation."
+      "es": "Google enseña a importar documentos y videos y recuperar fragmentos con página o marca de tiempo mediante SearchDocuments. Los notebooks explican filtros, segmentación, reranking y búsqueda con audio. Puedes adaptar esos criterios a cualquier RAG; el servicio está en vista previa y el reranking descrito solo funciona con documentos.",
+      "en": "Google shows how to import documents and videos and retrieve segments with page numbers or timestamps through SearchDocuments. The notebooks cover filters, segmentation, reranking and audio-aware search. Those choices transfer to any RAG system; the service is in preview, and the described reranking works only for documents."
     },
-    "sharedAt": "2026-11-23",
     "image": {
-      "src": "assets/articles/2026-11-23/robot-workcell-640.webp",
-      "srcset": "assets/articles/2026-11-23/robot-workcell-160.webp 160w, assets/articles/2026-11-23/robot-workcell-320.webp 320w, assets/articles/2026-11-23/robot-workcell-640.webp 640w",
+      "src": "assets/articles/2026-11-30/document-retrieval-640.webp",
+      "srcset": "assets/articles/2026-11-30/document-retrieval-160.webp 160w, assets/articles/2026-11-30/document-retrieval-320.webp 320w, assets/articles/2026-11-30/document-retrieval-640.webp 640w",
       "width": 640,
       "height": 960,
       "alt": {
-        "es": "Un brazo robótico con cámara coloca un cubo sobre una cinta transportadora.",
-        "en": "A robot arm with a camera places a cube on a conveyor belt."
-      }
-    }
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.21845",
-    "title": "EmbedGym: Letting Coding Agents Develop and Debug Embedded Firmware Without Physical Hardware",
-    "source": "EmbedGym · arXiv",
-    "publishedAt": "2026-11-16",
-    "summaries": {
-      "es": "EmbedGym permite que un agente ejecute firmware, cambie entradas de sensores e inspeccione periféricos simulados. El preprint muestra por qué compilar y leer logs no basta: hay que provocar estados y comprobar respuestas. Su comparación física abarca 60 binarios; la simulación aporta pruebas reproducibles, pero conviene verificar también la placa real.",
-      "en": "EmbedGym lets an agent execute firmware, change sensor inputs and inspect simulated peripherals. The preprint explains why compilation and logs are insufficient: actively vary conditions and check responses. Its physical comparison covers 60 binaries; simulation provides repeatable tests, while the real board still needs verification."
-    },
-    "sharedAt": "2026-11-23",
-    "image": {
-      "src": "assets/articles/2026-11-23/firmware-lab-640.webp",
-      "srcset": "assets/articles/2026-11-23/firmware-lab-160.webp 160w, assets/articles/2026-11-23/firmware-lab-320.webp 320w, assets/articles/2026-11-23/firmware-lab-640.webp 640w",
-      "width": 640,
-      "height": 960,
-      "alt": {
-        "es": "Una placa de pruebas con microcontrolador, perilla y LED conectados a una sonda.",
-        "en": "A test board with a microcontroller, knob and LED connected to a probe."
+        "es": "Una lupa une un libro abierto con una tira vertical de película.",
+        "en": "A magnifying glass connects an open book with a vertical filmstrip."
       }
     }
   }
