@@ -1,107 +1,107 @@
 // Weekly readings. publishedAt is the original publication date; sharedAt is internal sharing history.
 window.SITE_ARTICLES = [
   {
-    "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-    "title": "Migrating our Messages API to Rust",
-    "source": "Anthropic",
-    "publishedAt": "2026-11-25",
-    "sharedAt": "2026-11-30",
-    "summaries": {
-      "es": "Anthropic explica cómo verificó una migración escrita con Claude: comparación con tráfico real, pruebas aisladas y revisión humana. La lección transferible es diseñar señales de verificación independientes del código generado, sin duplicar cobros ni exponer solicitudes privadas. Pasar los tests iniciales no garantizaba comportarse igual que producción.",
-      "en": "Anthropic explains how it verified a migration written with Claude: comparison against live traffic, isolated tests and human review. The transferable lesson is to design verification signals independent of generated code, without double billing or exposing private requests. Passing the initial tests did not guarantee parity with production."
-    },
-    "image": {
-      "src": "assets/articles/2026-11-30/migration-parity-640.webp",
-      "srcset": "assets/articles/2026-11-30/migration-parity-160.webp 160w, assets/articles/2026-11-30/migration-parity-320.webp 320w, assets/articles/2026-11-30/migration-parity-640.webp 640w",
-      "width": 640,
-      "height": 960,
-      "alt": {
-        "es": "Dos columnas de módulos conectadas por un comparador con lente central.",
-        "en": "Two columns of modules connected by a comparator with a central lens."
-      }
-    }
-  },
-  {
-    "url": "https://huggingface.co/blog/sensenova/roborsi",
-    "title": "SenseNova-RoboRSI: Integrating VLA and Code as Policy Through Model–Harness Co-Evolution",
-    "source": "SenseNova · Hugging Face",
-    "publishedAt": "2026-11-25",
-    "sharedAt": "2026-11-30",
-    "summaries": {
-      "es": "RoboRSI combina propuestas de movimiento de un modelo visión-lenguaje-acción con control programado que puede revisarlas y corregirlas. Explica cómo mejorar juntos el modelo y sus herramientas, con pesos y código abiertos. Sus pruebas físicas abarcan diez intentos por tarea: ilustran recuperación y coordinación, pero todavía muestran errores de precisión.",
-      "en": "RoboRSI combines motion proposals from a vision-language-action model with programmed control that can inspect and correct them. It explains how to improve the model and its tools together, with open weights and code. Physical tests cover ten attempts per task: they illustrate recovery and coordination while still showing precision errors."
-    },
-    "image": {
-      "src": "assets/articles/2026-11-30/robot-policy-640.webp",
-      "srcset": "assets/articles/2026-11-30/robot-policy-160.webp 160w, assets/articles/2026-11-30/robot-policy-320.webp 320w, assets/articles/2026-11-30/robot-policy-640.webp 640w",
-      "width": 640,
-      "height": 960,
-      "alt": {
-        "es": "Dos pinzas robóticas alinean un cuenco sobre otro bajo una cámara.",
-        "en": "Two robotic grippers align one bowl above another beneath a camera."
-      }
-    }
-  },
-  {
-    "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-    "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-    "source": "NVIDIA · Hugging Face",
-    "publishedAt": "2026-11-24",
-    "sharedAt": "2026-11-30",
-    "summaries": {
-      "es": "Un tutorial completo para añadir evasión de obstáculos a Microduck: sensor ToF, entrenamiento en simulación, exportación ONNX y pruebas en el robot. Separa navegación y equilibrio; el navegador corre en una laptop. Incluye modo sin movimiento, límite de velocidad y parada con datos vencidos, detalles útiles al integrar IA con electrónica.",
-      "en": "A complete tutorial for adding obstacle avoidance to Microduck: ToF sensing, simulation training, ONNX export and robot testing. Navigation is separate from balance, and the navigator runs on a laptop. A motion-free dry run, speed limit and stale-input stop offer useful details for integrating AI with electronics."
-    },
-    "image": {
-      "src": "assets/articles/2026-11-30/microduck-navigation-640.webp",
-      "srcset": "assets/articles/2026-11-30/microduck-navigation-160.webp 160w, assets/articles/2026-11-30/microduck-navigation-320.webp 320w, assets/articles/2026-11-30/microduck-navigation-640.webp 640w",
-      "width": 640,
-      "height": 960,
-      "alt": {
-        "es": "Un pequeño robot bípedo con sensor frontal sortea dos conos.",
-        "en": "A small biped robot with a front sensor steps around two cones."
-      }
-    }
-  },
-  {
-    "url": "https://aws.amazon.com/blogs/security/delegate-user-access-to-ai-agents-with-amazon-cognito-token-exchange/",
-    "title": "Delegate user access to AI agents with Amazon Cognito token exchange",
+    "url": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+    "title": "Introducing AWS Credential Daemon",
     "source": "AWS",
-    "publishedAt": "2026-11-24",
-    "sharedAt": "2026-11-30",
+    "publishedAt": "2026-12-04",
     "summaries": {
-      "es": "Una guía para que los agentes actúen por un usuario con tokens limitados al recurso y los permisos necesarios. Distingue delegación de suplantación y conserva quién autorizó y quién ejecutó la acción. Usa Cognito y AgentCore, pero reducir permisos en cada salto y verificar ambas identidades son principios trasladables a tu backend.",
-      "en": "A guide to letting agents act for a user with tokens limited to the required resource and permissions. It distinguishes delegation from impersonation and preserves who authorized and who performed the action. It uses Cognito and AgentCore, but narrowing permissions at each hop and checking both identities transfer to your own backend."
+      "es": "Una guía para sacar secretos del alcance de agentes locales: custodia en el dispositivo, credenciales temporales y firma de solicitudes fuera del sandbox. El patrón sirve también para otras APIs. La integración con AWS CLI está en vista previa; guardar las claves de forma segura no basta sin aislamiento y permisos limitados.",
+      "en": "A guide to keeping secrets out of local agents’ reach: device-backed custody, temporary credentials and request signing outside the sandbox. The pattern also applies to other APIs. AWS CLI integration is in preview; secure key storage still needs isolation and narrowly scoped permissions."
     },
+    "sharedAt": "2026-12-07",
     "image": {
-      "src": "assets/articles/2026-11-30/delegated-access-640.webp",
-      "srcset": "assets/articles/2026-11-30/delegated-access-160.webp 160w, assets/articles/2026-11-30/delegated-access-320.webp 320w, assets/articles/2026-11-30/delegated-access-640.webp 640w",
+      "src": "assets/articles/2026-12-07/credential-vault-640.webp",
+      "srcset": "assets/articles/2026-12-07/credential-vault-160.webp 160w, assets/articles/2026-12-07/credential-vault-320.webp 320w, assets/articles/2026-12-07/credential-vault-640.webp 640w",
       "width": 640,
       "height": 960,
       "alt": {
-        "es": "Una mano entrega una llave pequeña a una pinza frente a una cerradura.",
-        "en": "A hand passes a small key to a gripper in front of a lock."
+        "es": "Una puerta de bóveda integrada en un circuito se conecta con un escudo.",
+        "en": "A vault door built into a circuit board connects to a shield."
       }
     }
   },
   {
-    "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
-    "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval",
-    "source": "Google Developers",
-    "publishedAt": "2026-11-24",
-    "sharedAt": "2026-11-30",
+    "url": "https://www.intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review/",
+    "title": "Open-sourcing NightFalcon: Intuit’s context-aware security harness",
+    "source": "Intuit · OpenAI",
+    "publishedAt": "2026-12-03",
     "summaries": {
-      "es": "Google enseña a importar documentos y videos y recuperar fragmentos con página o marca de tiempo mediante SearchDocuments. Los notebooks explican filtros, segmentación, reranking y búsqueda con audio. Puedes adaptar esos criterios a cualquier RAG; el servicio está en vista previa y el reranking descrito solo funciona con documentos.",
-      "en": "Google shows how to import documents and videos and retrieve segments with page numbers or timestamps through SearchDocuments. The notebooks cover filters, segmentation, reranking and audio-aware search. Those choices transfer to any RAG system; the service is in preview, and the described reranking works only for documents."
+      "es": "Intuit y OpenAI explican un sistema abierto que sigue reglas de negocio entre repositorios y somete sus hallazgos a revisión adversarial. Enseña a conservar evidencia, registrar dudas y probar si una falla es alcanzable. Puedes adaptar ese proceso a tu backend; los agentes todavía requieren validación humana y pruebas de regresión.",
+      "en": "Intuit and OpenAI explain an open system that traces business rules across repositories and subjects findings to adversarial review. It teaches evidence preservation, explicit uncertainty and testing whether a flaw is reachable. The process transfers to your backend; agents still need human validation and regression tests."
     },
+    "sharedAt": "2026-12-07",
     "image": {
-      "src": "assets/articles/2026-11-30/document-retrieval-640.webp",
-      "srcset": "assets/articles/2026-11-30/document-retrieval-160.webp 160w, assets/articles/2026-11-30/document-retrieval-320.webp 320w, assets/articles/2026-11-30/document-retrieval-640.webp 640w",
+      "src": "assets/articles/2026-12-07/workflow-review-640.webp",
+      "srcset": "assets/articles/2026-12-07/workflow-review-160.webp 160w, assets/articles/2026-12-07/workflow-review-320.webp 320w, assets/articles/2026-12-07/workflow-review-640.webp 640w",
       "width": 640,
       "height": 960,
       "alt": {
-        "es": "Una lupa une un libro abierto con una tira vertical de película.",
-        "en": "A magnifying glass connects an open book with a vertical filmstrip."
+        "es": "Una sonda inspecciona el contacto abierto de tres relés conectados.",
+        "en": "A probe inspects an open contact in three connected relays."
+      }
+    }
+  },
+  {
+    "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+    "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+    "source": "NVIDIA",
+    "publishedAt": "2026-12-03",
+    "summaries": {
+      "es": "Una implementación que conecta cámaras e instrucciones con puntos de trayectoria y un controlador de movimiento separado. Incluye ajuste con demostraciones, comparación en simulación y preparación para Jetson Thor. La lección es evaluar el ciclo completo de percepción y acción; los resultados simulados no garantizan seguridad física.",
+      "en": "An implementation connecting cameras and instructions to waypoints and a separate motion controller. It includes fine-tuning on demonstrations, simulation comparisons and preparation for Jetson Thor. The lesson is to evaluate the full perception–action loop; simulated results do not guarantee physical safety."
+    },
+    "sharedAt": "2026-12-07",
+    "image": {
+      "src": "assets/articles/2026-12-07/robot-waypoints-640.webp",
+      "srcset": "assets/articles/2026-12-07/robot-waypoints-160.webp 160w, assets/articles/2026-12-07/robot-waypoints-320.webp 320w, assets/articles/2026-12-07/robot-waypoints-640.webp 640w",
+      "width": 640,
+      "height": 960,
+      "alt": {
+        "es": "Un robot humanoide sigue baldosas luminosas hacia una puerta.",
+        "en": "A humanoid robot follows bright floor tiles toward a doorway."
+      }
+    }
+  },
+  {
+    "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+    "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+    "source": "NVIDIA",
+    "publishedAt": "2026-12-01",
+    "summaries": {
+      "es": "Conecta el paradigma de Jev y otros modelos de decisión con un supervisor que revisa mensajes y llamadas a herramientas. Explica decisiones discretas, probabilidades y escalamiento cuando falta confianza, junto con el costo de revisar cada paso. Las mediciones son de NVIDIA y configuraciones concretas; rapidez no equivale a seguridad validada.",
+      "en": "Connects Jev and other decision models to a watchdog that reviews messages and tool calls. It explains discrete decisions, probabilities and escalation when confidence is low, alongside the cost of checking every step. Measurements come from NVIDIA on specific configurations; speed is not validated security."
+    },
+    "sharedAt": "2026-12-07",
+    "image": {
+      "src": "assets/articles/2026-12-07/decision-switch-640.webp",
+      "srcset": "assets/articles/2026-12-07/decision-switch-160.webp 160w, assets/articles/2026-12-07/decision-switch-320.webp 320w, assets/articles/2026-12-07/decision-switch-640.webp 640w",
+      "width": 640,
+      "height": 960,
+      "alt": {
+        "es": "Un microchip con palanca selecciona una de dos vías ferroviarias.",
+        "en": "A microchip with a lever selects one of two railway tracks."
+      }
+    }
+  },
+  {
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "source": "Google DeepMind",
+    "publishedAt": "2026-12-01",
+    "summaries": {
+      "es": "Dataset Curator y Citation Checker muestran cómo extraer datos con su ubicación exacta y comprobar por separado si una referencia existe y si respalda una afirmación. Es un patrón útil para productos que procesan documentos: definir el esquema, conservar procedencia y facilitar revisión humana. Las evaluaciones publicadas todavía muestran errores y omisiones.",
+      "en": "Dataset Curator and Citation Checker show how to extract data with exact source locations and separately check whether a reference exists and supports a claim. A useful pattern for document-processing products: define the schema, preserve provenance and enable human review. Published evaluations still show errors and omissions."
+    },
+    "sharedAt": "2026-12-07",
+    "image": {
+      "src": "assets/articles/2026-12-07/source-trace-640.webp",
+      "srcset": "assets/articles/2026-12-07/source-trace-160.webp 160w, assets/articles/2026-12-07/source-trace-320.webp 320w, assets/articles/2026-12-07/source-trace-640.webp 640w",
+      "width": 640,
+      "height": 960,
+      "alt": {
+        "es": "Una cinta conecta un elemento de unas hojas con su ficha en un cajón.",
+        "en": "A ribbon connects an item on stacked sheets to its card in a drawer."
       }
     }
   }
