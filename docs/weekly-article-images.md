@@ -1,5 +1,7 @@
 # Article illustrations and weekly publishing
 
+> Archived on 2026-12-12. The weekly task was deleted. The contact page does not load or publish this archive.
+
 Approved with the design on 2026-09-23. Apply this workflow after verifying the production deployment; the saved automation is the source of truth for activation status.
 
 ## Activation after design approval

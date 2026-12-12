@@ -1,48 +1,36 @@
 window.SITE_TRANSLATIONS = {
   es: {
-    meta: {
-      title: "César Contreras | Líder técnico",
-      description: "Líder técnico en Koda IA. Software, IA y herramientas para operación real.",
-      socialImageAlt: "Retrato pixel art de César Contreras"
-    },
-    shared: {
-      skipLink: "Saltar al contenido",
-      languageLabel: "Cambiar idioma"
-    },
-    hero: {
-      rolePrefix: "Líder técnico en",
-      summary: "Construyo software, IA y herramientas para operación real.",
-      portraitAlt: "Retrato pixel art de César Contreras"
-    },
-    contacts: {
-      navigationLabel: "Enlaces de contacto"
-    },
-    articles: {
-      title: "Artículos que recomiendo",
-      open: "Abrir artículo"
-    }
+    title: "César Contreras | Líder técnico en Koda IA",
+    description: "César Contreras, líder técnico en Koda IA. Desarrollo software que combina video, telemetría e IA para monitorear flotillas de montacargas.",
+    portrait: "Retrato pixel art de César Contreras",
+    skip: "Saltar al contenido",
+    language: "Cambiar idioma",
+    dark: "Modo oscuro",
+    light: "Modo claro",
+    role: "Líder técnico en",
+    intro: "Desarrollo software que combina video, telemetría e IA para monitorear flotillas de montacargas.",
+    art: "Computadora retro con un montacargas en pantalla, una taza de café y una planta, en pixel art.",
+    contact: "Contacto",
+    copy: "Copiar correo",
+    copied: "Correo copiado",
+    copyFailed: "Selecciona el correo para copiarlo.",
+    save: "Guardar contacto",
   },
   en: {
-    meta: {
-      title: "César Contreras | Technical lead",
-      description: "Technical lead at Koda IA. Software, AI, and tools for real-world operations.",
-      socialImageAlt: "Pixel art portrait of César Contreras"
-    },
-    shared: {
-      skipLink: "Skip to content",
-      languageLabel: "Change language"
-    },
-    hero: {
-      rolePrefix: "Technical lead at",
-      summary: "I build software, AI, and tools for real operations.",
-      portraitAlt: "Pixel art portrait of César Contreras"
-    },
-    contacts: {
-      navigationLabel: "Contact links"
-    },
-    articles: {
-      title: "Articles I recommend",
-      open: "Open article"
-    }
-  }
+    title: "César Contreras | Technical lead at Koda IA",
+    description: "César Contreras, technical lead at Koda IA. I build software that combines video, telemetry and AI to monitor forklift fleets.",
+    portrait: "Pixel art portrait of César Contreras",
+    skip: "Skip to content",
+    language: "Change language",
+    dark: "Dark mode",
+    light: "Light mode",
+    role: "Technical lead at",
+    intro: "I build software that combines video, telemetry and AI to monitor forklift fleets.",
+    art: "Pixel art of a retro computer displaying a forklift, a cup of coffee and a potted plant.",
+    contact: "Contact",
+    copy: "Copy email address",
+    copied: "Email copied",
+    copyFailed: "Select the email address to copy it.",
+    save: "Save contact",
+  },
 };

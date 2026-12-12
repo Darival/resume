@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Contreras;César;;;
+FN:César Contreras
+ORG:Koda IA
+TITLE:Líder técnico
+EMAIL;TYPE=INTERNET:hi@cerco.dev
+URL:https://cerco.dev/
+X-SOCIALPROFILE;TYPE=github:https://github.com/Darival
+END:VCARD

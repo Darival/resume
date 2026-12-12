@@ -1,5 +1,7 @@
 # Local scroll design review
 
+> Historical review of the retired articles section. The current static contact page uses CSS for interactions.
+
 Implemented for local review on 2026-09-21; updated to compact left-hand thumbnails on 2026-09-22, then regenerated as coarse vertical pixel art on 2026-09-23 following review. Approved for production publication on 2026-09-23. The checks below describe local validation; production and automation completion must be verified in the deployment task.
 
 ## Preview

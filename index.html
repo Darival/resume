@@ -1,118 +1,101 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n="meta.title">César Contreras | Líder técnico</title>
-    <meta name="description" content="Líder técnico en Koda IA. Software, IA y herramientas para operación real." data-i18n-attr="content: meta.description">
-    <meta name="theme-color" content="#e7f2ef" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#071412" media="(prefers-color-scheme: dark)">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title data-i18n="title">César Contreras | Líder técnico en Koda IA</title>
+  <meta name="description" content="César Contreras, líder técnico en Koda IA. Desarrollo software que combina video, telemetría e IA para monitorear flotillas de montacargas." data-i18n="description">
 
-    <meta property="og:type" content="profile">
-    <meta property="og:site_name" content="CERCO.DEV">
-    <meta property="og:url" content="https://cerco.dev/">
-    <meta property="og:title" content="César Contreras | Líder técnico" data-i18n-attr="content: meta.title">
-    <meta property="og:description" content="Líder técnico en Koda IA. Software, IA y herramientas para operación real." data-i18n-attr="content: meta.description">
-    <meta property="og:image" content="https://cerco.dev/avatar-pixel.png">
-    <meta property="og:image:width" content="1254">
-    <meta property="og:image:height" content="1254">
-    <meta property="og:image:alt" content="Retrato pixel art de César Contreras" data-i18n-attr="content: meta.socialImageAlt">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="CERCO.DEV">
+  <meta property="og:url" content="https://cerco.dev/">
+  <meta property="og:title" content="César Contreras | Líder técnico en Koda IA" data-i18n="title">
+  <meta property="og:description" content="César Contreras, líder técnico en Koda IA. Desarrollo software que combina video, telemetría e IA para monitorear flotillas de montacargas." data-i18n="description">
+  <meta property="og:image" content="https://cerco.dev/avatar-pixel.png">
+  <meta property="og:image:width" content="1254">
+  <meta property="og:image:height" content="1254">
+  <meta property="og:image:alt" content="Retrato pixel art de César Contreras" data-i18n="portrait">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="César Contreras | Líder técnico en Koda IA" data-i18n="title">
+  <meta name="twitter:description" content="César Contreras, líder técnico en Koda IA. Desarrollo software que combina video, telemetría e IA para monitorear flotillas de montacargas." data-i18n="description">
+  <meta name="twitter:image" content="https://cerco.dev/avatar-pixel.png">
+  <meta name="twitter:image:alt" content="Retrato pixel art de César Contreras" data-i18n="portrait">
 
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="César Contreras | Líder técnico" data-i18n-attr="content: meta.title">
-    <meta name="twitter:description" content="Líder técnico en Koda IA. Software, IA y herramientas para operación real." data-i18n-attr="content: meta.description">
-    <meta name="twitter:image" content="https://cerco.dev/avatar-pixel.png">
-    <meta name="twitter:image:alt" content="Retrato pixel art de César Contreras" data-i18n-attr="content: meta.socialImageAlt">
-
-    <link rel="canonical" href="https://cerco.dev/">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="shortcut icon" href="favicon.svg">
-    <link rel="preload" href="fonts/manrope-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/newsreader-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="avatar-pixel-800.webp" as="image" type="image/webp" imagesrcset="avatar-pixel-400.webp 400w, avatar-pixel-600.webp 600w, avatar-pixel-800.webp 800w, avatar-pixel-1254.webp 1254w" imagesizes="(max-width: 767px) and (max-height: 620px) min(calc(100vw - 2rem), 11rem), (max-width: 767px) min(calc(100vw - 2rem), 20rem, 38svh), min(calc(47.5vw - 1.25rem), 36rem, 70dvh)" fetchpriority="high">
-    <link rel="stylesheet" href="style.css">
-    <script src="translations.js" defer></script>
-    <script src="articles.js" defer></script>
-    <script src="assets/vendor/gsap.min.js" defer></script>
-    <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
-    <script src="motion.js" defer></script>
-    <script src="app.js" defer></script>
+  <link rel="canonical" href="https://cerco.dev/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="fonts/manrope-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    try {
+      const theme = localStorage.getItem("site-theme");
+      if (theme === "light" || theme === "dark") document.documentElement.style.colorScheme = theme;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="translations.js" defer></script>
+  <script src="app.js" defer></script>
 </head>
-
 <body>
-    <a class="skip-link" href="#main" data-i18n="shared.skipLink">Saltar al contenido</a>
+  <a class="skip-link" href="#main" data-i18n="skip">Saltar al contenido</a>
 
-    <header class="site-header">
-        <div class="site-shell header-inner">
-            <a class="site-mark" href="/" aria-label="CERCO.DEV">CERCO.DEV</a>
+  <header class="masthead">
+    <a class="signature" href="/" aria-label="CERCO.DEV">
+      <img src="assets/portrait.webp" width="48" height="48" alt="">
+      <span>CERCO<span class="domain">.DEV</span></span>
+    </a>
+    <div class="preferences" hidden>
+      <div class="languages" role="group" aria-label="Cambiar idioma" data-label="language">
+        <button type="button" lang="es" data-lang="es" aria-pressed="true">ES</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" lang="en" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme" type="button" aria-label="Modo oscuro" data-label="dark" aria-pressed="false">
+        <svg aria-hidden="true"><use href="assets/icons.svg#moon"/></svg>
+      </button>
+    </div>
+  </header>
 
-            <div class="language-toggle" role="group" aria-label="Cambiar idioma" data-language-toggle data-i18n-attr="aria-label: shared.languageLabel">
-                <button type="button" data-lang="es" aria-pressed="false">ES</button>
-                <button type="button" data-lang="en" aria-pressed="false">EN</button>
-            </div>
+  <main id="main">
+    <div class="profile">
+      <h1>César <span>Contreras</span></h1>
+      <p class="role"><span data-i18n="role">Líder técnico en</span>
+        <a href="https://kodaia.com" target="_blank" rel="noopener noreferrer">Koda IA<svg aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"/></svg></a>
+      </p>
+      <p class="intro" data-i18n="intro">Desarrollo software que combina video, telemetría e IA para monitorear flotillas de montacargas.</p>
+
+      <nav class="contact" aria-label="Contacto" data-label="contact">
+        <div class="email">
+          <a id="email" href="mailto:hi@cerco.dev">
+            <svg aria-hidden="true"><use href="assets/icons.svg#mail"/></svg>
+            hi@cerco.dev
+          </a>
+          <button class="copy" type="button" aria-label="Copiar correo" data-label="copy" hidden>
+            <svg aria-hidden="true"><use href="assets/icons.svg#copy"/></svg>
+          </button>
+          <span id="feedback" role="status"></span>
         </div>
-    </header>
+        <a class="github" href="https://github.com/Darival" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true"><use href="assets/icons.svg#brand-github"/></svg>
+          GitHub
+          <svg class="arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"/></svg>
+        </a>
+      </nav>
+    </div>
 
-    <main id="main">
-        <section class="hero" aria-labelledby="hero-title">
-            <div class="site-shell hero-layout">
-                <figure class="hero-media">
-                    <picture>
-                        <source type="image/webp" srcset="avatar-pixel-400.webp 400w, avatar-pixel-600.webp 600w, avatar-pixel-800.webp 800w, avatar-pixel-1254.webp 1254w" sizes="(max-width: 767px) and (max-height: 620px) min(calc(100vw - 2rem), 11rem), (max-width: 767px) min(calc(100vw - 2rem), 20rem, 38svh), min(calc(47.5vw - 1.25rem), 36rem, 70dvh)">
-                        <img src="avatar-pixel.png" width="1254" height="1254" alt="Retrato pixel art de César Contreras" fetchpriority="high" data-i18n-attr="alt: hero.portraitAlt">
-                    </picture>
-                </figure>
+    <img class="workstation"
+         src="assets/workstation-800.webp"
+         srcset="assets/workstation-480.webp 480w, assets/workstation-800.webp 800w, assets/workstation-1254.webp 1254w"
+         sizes="(min-width: 600px) and (max-width: 1024px) and (max-aspect-ratio: 9/10) min(46vw, 33svh, 416px), (max-width: 759px) min(64vw, 29svh, 300px), min(42vw, 550px)"
+         width="1254" height="1254" fetchpriority="high"
+         alt="Computadora retro con un montacargas en pantalla, una taza de café y una planta, en pixel art." data-i18n="art">
+  </main>
 
-                <div class="hero-copy">
-                    <p class="hero-role"><span data-i18n="hero.rolePrefix">Líder técnico en</span> <a href="https://kodaia.com" target="_blank" rel="noopener noreferrer">Koda IA</a></p>
-                    <h1 id="hero-title"><span>César</span><span>Contreras</span></h1>
-                    <p class="hero-summary" data-i18n="hero.summary">Construyo software, IA y herramientas para operación real.</p>
-
-                    <nav class="contact-links" aria-label="Enlaces de contacto" data-i18n-attr="aria-label: contacts.navigationLabel">
-                        <a class="contact-link contact-link-primary" href="mailto:hi@cerco.dev">hi@cerco.dev</a>
-                        <a class="contact-link" href="https://github.com/Darival" target="_blank" rel="noopener noreferrer">github.com/Darival</a>
-                    </nav>
-                </div>
-            </div>
-        </section>
-
-        <section id="articles" class="articles" aria-labelledby="articles-title" data-articles-section hidden>
-            <div class="site-shell">
-                <header class="articles-heading">
-                    <h2 id="articles-title" data-i18n="articles.title">Artículos que recomiendo</h2>
-                </header>
-
-                <ul class="article-list" data-articles-list></ul>
-            </div>
-        </section>
-
-        <template id="article-template">
-            <li class="article-row">
-                <a class="article-link" href="#" target="_blank" rel="noopener noreferrer">
-                    <div class="article-copy">
-                        <div class="article-meta">
-                            <span data-article-source></span>
-                            <time data-article-date></time>
-                        </div>
-                        <h3 data-article-title>Artículo</h3>
-                        <p data-article-summary></p>
-                        <span class="article-action" data-article-action></span>
-                    </div>
-                    <figure class="article-visual" data-article-visual hidden>
-                        <img width="1280" height="960" loading="lazy" decoding="async" alt="">
-                    </figure>
-                </a>
-            </li>
-        </template>
-    </main>
-
-    <footer class="site-footer">
-        <div class="site-shell footer-inner">
-            <p>© <span data-current-year>2026</span> César Contreras</p>
-            <p>CERCO.DEV</p>
-        </div>
-    </footer>
+  <footer>
+    <p>© <span id="year">2026</span> César Contreras</p>
+    <a class="save" href="cesar-contreras.vcf" download>
+      <svg aria-hidden="true"><use href="assets/icons.svg#download"/></svg>
+      <span data-i18n="save">Guardar contacto</span>
+    </a>
+  </footer>
 </body>
-
 </html>
